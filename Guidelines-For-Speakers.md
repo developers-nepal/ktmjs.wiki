@@ -6,9 +6,9 @@
   * Meetup Logo
   * Your twitter handle
   * Event Hashtag (e.g. #ktmjsmeetup)
-  * Upload the presentation on slideshare even before you come to the meetup and keep a bit.ly easy-to-remember url like bit.ly/ktmjs-meteor that redirects to the slideshare URL
-2. The presentation can generate leads for your business or enhance your reputation. Make sure the first slide is attractive.
-3. Limit the use of words
+2. Upload the presentation on slideshare even before you come to the meetup and keep a bit.ly easy-to-remember url like bit.ly/ktmjs-meteor that redirects to the slideshare URL
+3. The presentation can generate leads for your business or enhance your reputation. Make sure the first slide is attractive.
+4. Limit the use of words
 
 ##Presentation##
 
