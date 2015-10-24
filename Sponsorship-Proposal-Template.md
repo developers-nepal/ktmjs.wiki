@@ -19,7 +19,7 @@ We hope to have the opportunity to share our full presentation of sponsorship be
 *[Call for Action]*  
 I will contact you on (date, time) to determine if a meeting is warranted. In the meantime, please do not hesitate to contact me at (phone number/email) with any questions.
 
-Sincerely,
-Name
-Event Coordinator
+Sincerely,  
+Name  
+Event Coordinator  
 Enclosure
